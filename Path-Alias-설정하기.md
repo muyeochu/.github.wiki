@@ -35,12 +35,16 @@
       "@pages/*": ["pages/*"],
       "@recoil/*": ["recoil/*"],
       "@styles/*": ["styles/*"],
+      "@/types/*": ["types/*"],
     },
   }
 }
 ```
 
 - 사용할 폴더에 따라 커스텀해서 사용하면 됨
+- `types`의 경우 `@types`로 사용하면 컴파일 에러가 발생
+  - `@types`는 TypeScript의 `DefinitelyTyped` 선언 파일들을 위한 경로라서 발생하는 문제
+  - 따라서 `@types` 대신 `@/types` 사용
 
 <br>
 
