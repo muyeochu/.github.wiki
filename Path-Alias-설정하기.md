@@ -35,7 +35,6 @@
       "@pages/*": ["pages/*"],
       "@recoil/*": ["recoil/*"],
       "@styles/*": ["styles/*"],
-      "@types/*": ["types/*"],
     },
   }
 }
